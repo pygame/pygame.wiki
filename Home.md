@@ -2,5 +2,5 @@
 
 Various information useful for extending Pygame.
 
-[[SDL 2 Summary]]
+[[SDL 2 Overview]]
 
