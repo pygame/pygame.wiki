@@ -1,5 +1,3 @@
-## SDL 2 Overview
-
 An attempt to make sense of SDL 2 from the [API documents](https://wiki.libsdl.org/APIByCategory),
 [tutorials](https://wiki.libsdl.org/Tutorials), and [source code](http://hg.libsdl.org/SDL).
 Explicit C language jargon and code will be avoided.
@@ -10,7 +8,7 @@ When _SDL_ is used without a version number, assume 2.0.4.
 
 This is an initial draft. Proper fact checking has yet to be done.
 
-### SDL Windows
+## SDL Windows
 
 An SDL window is a display window.
 When created, it has a title, size, and position.
@@ -27,7 +25,7 @@ When a window is finally destroyed, its renderer or surface becomes invalid.
 A display surface cannot be reassigned to another window.
 Under certain circumstances a renderer can switch windows, though it is unclear if this is advisable.
 
-### SDL Renders
+## SDL Renders
 
 A renderer is a, possibly, hardware accelerated mechanism for copying pixel data.
 A renderer can be created for a window or a surface.
@@ -39,7 +37,7 @@ Textures are created specifically for the renderers that use them.
 More than one texture can be created for a given renderer.
 When a renderer is destroyed its textures become invalid.
 
-### SDL Textures
+## SDL Textures
 
 A texture is a video hardware surface.
 All renderers take pixel data from textures.
